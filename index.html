@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <!--^FONTS-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <!--^FONT AWESOME -->
+    <link rel="stylesheet" href="./Css/all.css">
+    <!--^BOOTSTRAP-->
+    <link rel="stylesheet" href="./Css/bootstrap.min.css">
+    <!--^CSS-->
+    <link rel="stylesheet" href="./Css/style.css">
+</head>
+
+<body style="background-color: #aca4a4; min-height: 100vh;" class="d-flex justify-content-center align-items-center">
+    <div class="loginpage m-auto p-5" style="background-color: #7fa8a8">
+        <div class="container text-center">
+            <h1 class="mb-4">Smart Login System</h1>
+            <input type="email" class="form-control mb-2" placeholder="Enter your Email" id="emailLogin">
+            <input type="password" class="form-control mb-2" placeholder="Enter your Password" id="passwordLogin">
+            <span id="notcorrect"></span>
+            <button class="btn btn-outline-green w-100 my-3" onclick="login()">login</button>
+            <p>Don’t have an account? <a href="./signup.html">Sign Up</a></p>
+        </div>
+    </div>
+
+<!--^JS-->
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/index.js"></script>
+</body>
+
+</html>
